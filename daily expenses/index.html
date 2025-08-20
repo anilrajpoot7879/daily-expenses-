@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>💰 My Expense Tracker</h1>
+            <p>Keep track of your daily expenses</p>
+        </header>
+
+        <div class="main-section">
+            <!-- Add Expense Form -->
+            <div class="form-container">
+                <h3>Add New Expense</h3>
+                <form id="expenseForm">
+                    <input type="text" id="description" placeholder="What did you buy?" required>
+                    
+                    <input type="number" id="amount" placeholder="How much? (₹)" required>
+                    
+                    <select id="category" required>
+                        <option value="">Select Category</option>
+                        <option value="food">🍕 Food</option>
+                        <option value="transport">🚗 Transport</option>
+                        <option value="shopping">🛍️ Shopping</option>
+                        <option value="entertainment">🎬 Entertainment</option>
+                        <option value="other">📝 Other</option>
+                    </select>
+                    
+                    <button type="submit">Add Expense</button>
+                </form>
+            </div>
+
+            <!-- Summary Cards -->
+            <div class="summary-container">
+                <div class="summary-card">
+                    <h4>Total Spent</h4>
+                    <p id="totalAmount">₹0</p>
+                </div>
+                <div class="summary-card">
+                    <h4>Total Expenses</h4>
+                    <p id="totalCount">0</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Expense List -->
+        <div class="expense-list">
+            <h3>Your Expenses</h3>
+            <div id="expenseContainer">
+                <div class="no-expenses">
+                    <p>No expenses added yet. Add your first expense above!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
